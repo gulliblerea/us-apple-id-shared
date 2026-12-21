@@ -1,16 +1,16 @@
 # 美区 Apple ID 共享｜为什么下载小火箭必须用美区账号
 
-[美区 Apple ID 共享账号获取与使用指南：为什么下载 Shadowrocket（小火箭）、ChatGPT、TikTok 必须用美区账号，美区共享号怎么登录、怎么退出、遇到密码错误或账号锁定怎么办。另附美区/港区/台区/日区/韩区/土耳其区独享老号现货入口，自动发货、可转区、带密保。](https://gg.tangping.icu/products)
+[美区 Apple ID 共享账号获取与使用指南：为什么下载 Shadowrocket（小火箭）、ChatGPT、TikTok 必须用美区账号，美区共享号怎么登录、怎么退出、遇到密码错误或账号锁定怎么办。另附美区/港区/台区/日区/韩区/土耳其区独享老号现货入口，自动发货、可转区、带密保。](https://nbid666.com/products)
 
 
 <p align="center"><b>👇 三个都是按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://gg.tangping.icu/products" title="各区独享老号现货，带密保、可转区、自动发货"><img src="assets/all_buy.png" alt="各区老号 · 立即购买" height="68"></a>
+  <a href="https://nbid666.com/products" title="各区独享老号现货，带密保、可转区、自动发货"><img src="assets/all_buy.png" alt="各区老号 · 立即购买" height="68"></a>
   <br><br>
   <a href="https://id.tangping.icu/" title="免费共享取号，密码定期轮换，失效自动重置"><img src="assets/all_free.png" alt="免费共享 · 立即取号" height="68"></a>
   <br><br>
-  <a href="https://gg.tangping.icu/products" title="全部地区现货，可对比价格"><img src="assets/all_regions.png" alt="全部地区 · 对比价格" height="68"></a>
+  <a href="https://nbid666.com/products" title="全部地区现货，可对比价格"><img src="assets/all_regions.png" alt="全部地区 · 对比价格" height="68"></a>
 </p>
 
 > 最近更新：2026-12-21
@@ -101,7 +101,7 @@ App Store → 右上角头像 → 拉到底 → 退出登录 → 输入共享美
 
 | 渠道 | 地址 | 说明 |
 |---|---|---|
-| **美区独享老号（推荐）** | [美区现货](https://gg.tangping.icu/categories/US) | 带密保、可转区、自动发货；同店另有港/台/日/韩/土/加/菲各区 |
+| **美区独享老号（推荐）** | [美区现货](https://nbid666.com/categories/US) | 带密保、可转区、自动发货；同店另有港/台/日/韩/土/加/菲各区 |
 | **免费共享取号** | [id.tangping.icu](https://id.tangping.icu/) | 美区/日区/韩区实时状态，密码按需获取 |
 | **教程全集（19 篇）** | [教程页](https://gulliblerea.github.io/-id-/) | 登录、报错、安全、隐私、客户端全覆盖 |
 
